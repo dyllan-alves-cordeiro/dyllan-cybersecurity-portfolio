@@ -150,7 +150,7 @@ const experiencesEn: Experience[] = [
   {
     company: 'Digytron BR',
     role: 'Software Engineering & Applied Security',
-    period: '2019 — Present',
+    period: '2025 — Present',
     summary: 'Identity governance, data security, and engineering-tool evolution for an own operation.',
     bullets: [
       'Implemented access-control policies (RBAC/IAM), applying the principle of least privilege in corporate systems.',

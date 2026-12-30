@@ -107,7 +107,7 @@ export const professionalExperiences: Experience[] = [
   {
     company: 'Digytron BR',
     role: 'Engenharia de Software & Segurança Aplicada',
-    period: '2019 — Atual',
+    period: '2025 — Atual',
     summary:
       'Governança de identidade, segurança de dados e evolução de ferramentas de engenharia para operação própria.',
     bullets: [
